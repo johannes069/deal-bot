@@ -24,11 +24,6 @@
   "info": "-13 % vs. UVP",
   "zeit": "2026-11-18T17:29:53+00:00"
  },
- "2829021": {
-  "gemeldet": true,
-  "info": "-57 % vs. UVP",
-  "zeit": "2026-11-13T19:51:49+00:00"
- },
  "2830152": {
   "gemeldet": false,
   "info": "kein Vergleichspreis",
@@ -244,6 +239,11 @@
   "info": "kein Vergleichspreis",
   "zeit": "2026-11-14T23:08:13+00:00"
  },
+ "2852116": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-14T05:32:03+00:00"
+ },
  "2852784": {
   "gemeldet": false,
   "info": "kein Vergleichspreis",
@@ -263,11 +263,6 @@
   "gemeldet": false,
   "info": "kein Vergleichspreis",
   "zeit": "2026-11-19T15:28:36+00:00"
- },
- "2853797": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T17:46:48+00:00"
  },
  "2854120": {
   "gemeldet": false,
@@ -364,460 +359,15 @@
   "info": "kein Vergleichspreis",
   "zeit": "2026-12-07T07:42:08+00:00"
  },
- "2870311": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T17:47:08+00:00"
- },
- "2870318": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T17:47:05+00:00"
- },
- "2870347": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T17:47:02+00:00"
- },
- "2870451": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T15:46:04+00:00"
- },
- "2870458": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T15:45:52+00:00"
- },
- "2870579": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T17:46:58+00:00"
- },
- "2870580": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T16:51:17+00:00"
- },
- "2870598": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T15:46:08+00:00"
- },
- "2870706": {
-  "gemeldet": true,
-  "info": "-62 % vs. UVP",
-  "zeit": "2026-11-13T15:46:00+00:00"
- },
- "2870707": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T15:45:49+00:00"
- },
- "2870710": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T15:45:45+00:00"
- },
- "2870715": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T15:45:41+00:00"
- },
- "2870717": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T16:51:07+00:00"
- },
- "2870721": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T15:45:56+00:00"
- },
- "2870722": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T15:45:37+00:00"
- },
- "2870723": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T15:45:34+00:00"
- },
- "2870725": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T15:45:30+00:00"
- },
- "2870728": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T15:45:27+00:00"
- },
- "2870732": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T15:45:23+00:00"
- },
- "2870734": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T15:45:20+00:00"
- },
- "2870735": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T15:45:16+00:00"
- },
- "2870740": {
-  "gemeldet": false,
-  "info": "--1151 % vs. UVP",
-  "zeit": "2026-11-13T16:51:03+00:00"
- },
- "2870741": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T16:50:59+00:00"
- },
- "2870745": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T16:51:14+00:00"
- },
- "2870746": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T16:50:56+00:00"
- },
- "2870750": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T16:50:52+00:00"
- },
- "2870752": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T16:50:49+00:00"
- },
- "2870759": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T16:51:10+00:00"
- },
- "2870763": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T16:50:45+00:00"
- },
  "2870764": {
   "gemeldet": false,
   "info": "kein Vergleichspreis",
   "zeit": "2026-11-15T23:09:08+00:00"
  },
- "2870767": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T16:50:42+00:00"
- },
- "2870772": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T16:50:38+00:00"
- },
- "2870781": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T16:50:34+00:00"
- },
- "2870782": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T16:50:30+00:00"
- },
- "2870783": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T16:50:27+00:00"
- },
- "2870791": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T17:46:54+00:00"
- },
- "2870799": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T17:47:12+00:00"
- },
- "2870801": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T17:46:51+00:00"
- },
- "2870823": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T18:48:27+00:00"
- },
- "2870827": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T18:48:24+00:00"
- },
- "2870829": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T18:48:17+00:00"
- },
- "2870832": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T18:48:03+00:00"
- },
- "2870833": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T18:48:20+00:00"
- },
- "2870841": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T18:48:13+00:00"
- },
- "2870846": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T18:48:10+00:00"
- },
- "2870852": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T18:48:06+00:00"
- },
- "2870856": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T19:51:37+00:00"
- },
- "2870857": {
-  "gemeldet": false,
-  "info": "-43 % vs. UVP",
-  "zeit": "2026-11-13T20:50:47+00:00"
- },
- "2870858": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T19:51:33+00:00"
- },
- "2870860": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T19:51:30+00:00"
- },
- "2870865": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T20:50:44+00:00"
- },
- "2870869": {
-  "gemeldet": true,
-  "info": "-51 % vs. UVP",
-  "zeit": "2026-11-13T19:51:44+00:00"
- },
- "2870870": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T19:51:26+00:00"
- },
- "2870873": {
-  "gemeldet": false,
-  "info": "kein Preis",
-  "zeit": "2026-11-13T19:51:23+00:00"
- },
- "2870880": {
-  "gemeldet": false,
-  "info": "kein Preis",
-  "zeit": "2026-11-13T19:51:20+00:00"
- },
- "2870888": {
-  "gemeldet": false,
-  "info": "kein Preis",
-  "zeit": "2026-11-13T19:51:16+00:00"
- },
- "2870889": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T19:51:12+00:00"
- },
- "2870890": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T19:51:09+00:00"
- },
- "2870891": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T19:51:05+00:00"
- },
- "2870892": {
-  "gemeldet": false,
-  "info": "kein Preis",
-  "zeit": "2026-11-13T19:51:02+00:00"
- },
- "2870894": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T22:40:44+00:00"
- },
- "2870895": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T19:51:40+00:00"
- },
- "2870896": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T19:50:58+00:00"
- },
- "2870907": {
-  "gemeldet": false,
-  "info": "-21 % vs. UVP",
-  "zeit": "2026-11-13T20:50:41+00:00"
- },
- "2870908": {
-  "gemeldet": false,
-  "info": "kein Preis",
-  "zeit": "2026-11-13T20:50:33+00:00"
- },
- "2870918": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T20:50:30+00:00"
- },
- "2870922": {
-  "gemeldet": false,
-  "info": "kein Preis",
-  "zeit": "2026-11-13T20:50:27+00:00"
- },
- "2870923": {
-  "gemeldet": false,
-  "info": "-21 % vs. UVP",
-  "zeit": "2026-11-13T21:44:48+00:00"
- },
- "2870925": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T20:50:23+00:00"
- },
- "2870926": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T20:50:37+00:00"
- },
- "2870927": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T20:50:15+00:00"
- },
- "2870931": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T20:50:19+00:00"
- },
- "2870940": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T20:50:12+00:00"
- },
- "2870944": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T21:44:52+00:00"
- },
- "2870948": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T21:44:41+00:00"
- },
- "2870957": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T21:44:45+00:00"
- },
- "2870975": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T22:40:40+00:00"
- },
- "2870979": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T22:40:37+00:00"
- },
- "2870981": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T22:40:33+00:00"
- },
- "2870985": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T23:37:47+00:00"
- },
  "2870988": {
   "gemeldet": false,
   "info": "kein Vergleichspreis",
   "zeit": "2026-11-14T07:57:59+00:00"
- },
- "2870993": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T23:37:44+00:00"
- },
- "2871000": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-13T23:37:40+00:00"
- },
- "2871002": {
-  "gemeldet": false,
-  "info": "kein Preis",
-  "zeit": "2026-11-14T00:53:24+00:00"
- },
- "2871009": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-14T00:53:21+00:00"
- },
- "2871010": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-14T00:53:17+00:00"
- },
- "2871015": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-14T00:53:14+00:00"
- },
- "2871018": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-14T00:53:10+00:00"
- },
- "2871021": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-14T01:57:36+00:00"
- },
- "2871035": {
-  "gemeldet": false,
-  "info": "kein Vergleichspreis",
-  "zeit": "2026-11-14T04:49:33+00:00"
- },
- "2871036": {
-  "gemeldet": false,
-  "info": "kein Preis",
-  "zeit": "2026-11-14T04:49:29+00:00"
  },
  "2871039": {
   "gemeldet": true,
@@ -15158,5 +14708,75 @@
   "gemeldet": false,
   "info": "kein Vergleichspreis",
   "zeit": "2026-12-13T14:55:38+00:00"
+ },
+ "2894862": {
+  "gemeldet": false,
+  "info": "kein Preis",
+  "zeit": "2026-12-14T05:32:00+00:00"
+ },
+ "2894874": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-14T05:31:56+00:00"
+ },
+ "2894877": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-14T05:31:53+00:00"
+ },
+ "2894889": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-14T05:31:49+00:00"
+ },
+ "2894894": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-14T05:31:46+00:00"
+ },
+ "2894914": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-14T05:31:43+00:00"
+ },
+ "2894924": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-14T05:31:39+00:00"
+ },
+ "2894928": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-14T05:31:36+00:00"
+ },
+ "2894947": {
+  "gemeldet": false,
+  "info": "kein Preis",
+  "zeit": "2026-12-14T05:31:32+00:00"
+ },
+ "2894955": {
+  "gemeldet": false,
+  "info": "kein Preis",
+  "zeit": "2026-12-14T05:31:29+00:00"
+ },
+ "2894959": {
+  "gemeldet": false,
+  "info": "kein Preis",
+  "zeit": "2026-12-14T05:31:25+00:00"
+ },
+ "2895022": {
+  "gemeldet": false,
+  "info": "kein Preis",
+  "zeit": "2026-12-14T05:31:18+00:00"
+ },
+ "2895033": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-14T05:31:22+00:00"
+ },
+ "2895037": {
+  "gemeldet": false,
+  "info": "kein Preis",
+  "zeit": "2026-12-14T05:31:15+00:00"
  }
 }
