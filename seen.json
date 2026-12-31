@@ -2114,6 +2114,11 @@
   "info": "kein Vergleichspreis",
   "zeit": "2026-12-13T14:55:38+00:00"
  },
+ "2894768": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-31T01:52:20+00:00"
+ },
  "2894862": {
   "gemeldet": false,
   "info": "kein Preis",
@@ -3008,6 +3013,11 @@
   "gemeldet": false,
   "info": "kein Vergleichspreis",
   "zeit": "2026-12-18T07:57:33+00:00"
+ },
+ "2897730": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-31T01:52:12+00:00"
  },
  "2897747": {
   "gemeldet": false,
@@ -6589,6 +6599,16 @@
   "info": "kein Vergleichspreis",
   "zeit": "2026-12-30T14:58:43+00:00"
  },
+ "2904154": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-31T01:52:38+00:00"
+ },
+ "2904156": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-31T01:52:34+00:00"
+ },
  "2904163": {
   "gemeldet": false,
   "info": "kein Vergleichspreis",
@@ -6663,5 +6683,60 @@
   "gemeldet": false,
   "info": "kein Vergleichspreis",
   "zeit": "2026-12-30T21:10:28+00:00"
+ },
+ "2904304": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-31T01:52:31+00:00"
+ },
+ "2904309": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-31T01:52:27+00:00"
+ },
+ "2904316": {
+  "gemeldet": false,
+  "info": "kein Preis",
+  "zeit": "2026-12-31T01:52:24+00:00"
+ },
+ "2904334": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-31T01:52:16+00:00"
+ },
+ "2904348": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-31T01:52:09+00:00"
+ },
+ "2904351": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-31T01:52:59+00:00"
+ },
+ "2904353": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-31T01:52:56+00:00"
+ },
+ "2904356": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-31T01:52:52+00:00"
+ },
+ "2904358": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-31T01:52:49+00:00"
+ },
+ "2904361": {
+  "gemeldet": false,
+  "info": "kein Vergleichspreis",
+  "zeit": "2026-12-31T01:52:45+00:00"
+ },
+ "2904365": {
+  "gemeldet": false,
+  "info": "-39 % vs. UVP",
+  "zeit": "2026-12-31T01:52:42+00:00"
  }
 }
